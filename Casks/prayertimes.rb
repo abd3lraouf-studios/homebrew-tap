@@ -1,6 +1,6 @@
 cask "prayertimes" do
-  version "6.1.1"
-  sha256 "6c576f162557a4e0b4f745191091633b41f1b3082307d982c79a75c0befe9714"
+  version "6.1.2"
+  sha256 "a79cdef69749fe0be5a5fda6f0eef1d34719e1bb1c19f4df0874718dc2900480"
 
   url "https://github.com/abd3lraouf-studios/PrayerTimes/releases/download/v#{version}/PrayerTimes-#{version}.dmg"
   name "PrayerTimes"
